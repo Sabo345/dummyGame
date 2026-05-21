@@ -1,0 +1,17 @@
+build/
+out/
+bin/
+errorlogs/
+
+.vs/
+.idea/
+
+CMakeSettings.json
+
+.kateproject.build
+compile_commands.json
+
+settings/
+saves/
+
+learningResources/
